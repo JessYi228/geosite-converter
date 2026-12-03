@@ -3,15 +3,15 @@
   "projectRevision": "cd92e138d7863bab8a700a5658028d4ef237721c",
   "upstream": {
     "repository": "https://github.com/v2fly/domain-list-community.git",
-    "revision": "5e6ae993cf0ccdf1db43514d7feae56e75cb1542"
+    "revision": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7"
   },
   "ai": {
     "name": "ai",
     "selectors": [
       "category-ai-!cn"
     ],
-    "surge": 219,
-    "mihomo": 220,
+    "surge": 223,
+    "mihomo": 224,
     "surgeUnsupportedRegexp": [
       "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
     ],
@@ -33,6 +33,7 @@
       "jetbrains-ai",
       "liveperson",
       "manus",
+      "meta-ai",
       "openai",
       "perplexity",
       "poe",
@@ -41,11 +42,11 @@
       "youmind"
     ]
   },
-  "sourceLists": 1560,
+  "sourceLists": 1561,
   "sha256": {
-    "surge/ai.list": "f3300d7dbc801d44171489d5ea4a7e8c15504b2587d6f492b77742d930b512e8",
-    "mihomo/ai.yaml": "66b736df2f642317bac13243ed3d601df5538d96bcabf2758357bd93c4b89cd2",
-    "source.json": "b50753e879efef5f9622170b809f976efd0f854a146f9e92552ac5c1c1ca214e",
-    "AI-SOURCES.md": "58e67369bdd8deb25e1c6fe180e28f672648ea6bbe28c9256f47a8fd02f7dbb2"
+    "surge/ai.list": "7c5e7b1364f92781e9c704960d93c0309f54aae3067f6b403c71528f0e7c570a",
+    "mihomo/ai.yaml": "e766f72a755f9e6b510fa4f4163df06bee28b01bf068a0e65c1ff7e257dd941e",
+    "source.json": "cae1852ff5aa8433c53fceab8d4f9a09c727251091a91a91f6a8c1d07241985f",
+    "AI-SOURCES.md": "f5b0733593ab6afae6047c629d8353852afd59c9933580f5c6f2e407f5777213"
   }
 }
