@@ -2,9 +2,9 @@
 
 此文件由当前配置和上游快照自动生成，与订阅文件使用相同版本。
 
-- 上游版本：`dbc72aba07463d0fa61f5767079969983d7cd80f`
+- 上游版本：`3b638b55da25c985a89e9e00fe124030dea87eab`
 - 入口：`category-ai-!cn`
-- Surge：223 条；mihomo：224 条。
+- Surge：227 条；mihomo：228 条。
 - 来源目录：24 个（含入口）。
 
 ## 递归 include 与归属来源目录
@@ -42,30 +42,30 @@ category-ai-!cn
 
 | 来源目录 | 直接规则 | 递归展开规则 |
 | --- | ---: | ---: |
-| [`data/category-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/category-ai-!cn) | 59 | 224 |
-| [`data/anthropic`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/anthropic) | 21 | 21 |
-| [`data/bytedance-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/bytedance-ai-!cn) | 3 | 7 |
-| [`data/dola`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/dola) | 4 | 4 |
-| [`data/cerebras`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/cerebras) | 1 | 1 |
-| [`data/comfy`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/comfy) | 3 | 4 |
-| [`data/comfy-ui-launcher`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/comfy-ui-launcher) | 1 | 1 |
-| [`data/cursor`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/cursor) | 5 | 5 |
-| [`data/elevenlabs`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/elevenlabs) | 3 | 3 |
-| [`data/envato`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/envato) | 4 | 4 |
-| [`data/github-copilot`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/github-copilot) | 7 | 7 |
-| [`data/google-deepmind`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/google-deepmind) | 50 | 50 |
-| [`data/groq`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/groq) | 1 | 1 |
-| [`data/huggingface`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/huggingface) | 3 | 3 |
-| [`data/jetbrains-ai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/jetbrains-ai) | 3 | 3 |
-| [`data/liveperson`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/liveperson) | 2 | 2 |
-| [`data/manus`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/manus) | 2 | 2 |
-| [`data/meta-ai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/meta-ai) | 8 | 8 |
-| [`data/openai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/openai) | 25 | 25 |
-| [`data/perplexity`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/perplexity) | 5 | 5 |
-| [`data/poe`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/poe) | 2 | 2 |
-| [`data/windsurf`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/windsurf) | 4 | 4 |
-| [`data/xai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/xai) | 5 | 5 |
-| [`data/youmind`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/youmind) | 3 | 3 |
+| [`data/category-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/category-ai-!cn) | 59 | 228 |
+| [`data/anthropic`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/anthropic) | 21 | 21 |
+| [`data/bytedance-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/bytedance-ai-!cn) | 3 | 7 |
+| [`data/dola`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/dola) | 4 | 4 |
+| [`data/cerebras`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/cerebras) | 1 | 1 |
+| [`data/comfy`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/comfy) | 3 | 4 |
+| [`data/comfy-ui-launcher`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/comfy-ui-launcher) | 1 | 1 |
+| [`data/cursor`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/cursor) | 5 | 5 |
+| [`data/elevenlabs`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/elevenlabs) | 3 | 3 |
+| [`data/envato`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/envato) | 4 | 4 |
+| [`data/github-copilot`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/github-copilot) | 7 | 7 |
+| [`data/google-deepmind`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/google-deepmind) | 50 | 50 |
+| [`data/groq`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/groq) | 1 | 1 |
+| [`data/huggingface`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/huggingface) | 3 | 3 |
+| [`data/jetbrains-ai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/jetbrains-ai) | 3 | 3 |
+| [`data/liveperson`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/liveperson) | 2 | 2 |
+| [`data/manus`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/manus) | 2 | 2 |
+| [`data/meta-ai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/meta-ai) | 8 | 8 |
+| [`data/openai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/openai) | 29 | 29 |
+| [`data/perplexity`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/perplexity) | 5 | 5 |
+| [`data/poe`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/poe) | 2 | 2 |
+| [`data/windsurf`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/windsurf) | 4 | 4 |
+| [`data/xai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/xai) | 5 | 5 |
+| [`data/youmind`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/youmind) | 3 | 3 |
 
 ## Surge 跳过的正则
 
@@ -79,7 +79,7 @@ category-ai-!cn
 
 ### category-ai-!cn
 
-[`data/category-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/category-ai-!cn)
+[`data/category-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/category-ai-!cn)
 
 ```text
 include:anthropic
@@ -181,7 +181,7 @@ tripo3d.ai
 
 ### anthropic
 
-[`data/anthropic`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/anthropic)
+[`data/anthropic`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/anthropic)
 
 ```text
 ant.dev
@@ -213,7 +213,7 @@ full:o1158394.ingest.us.sentry.io @telemetry
 
 ### bytedance-ai-!cn
 
-[`data/bytedance-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/bytedance-ai-!cn)
+[`data/bytedance-ai-!cn`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/bytedance-ai-!cn)
 
 ```text
 include:dola
@@ -228,7 +228,7 @@ trae.ai @!cn
 
 ### dola
 
-[`data/dola`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/dola)
+[`data/dola`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/dola)
 
 ```text
 # Dola, formly ciciai, an AI service of bytedance
@@ -240,7 +240,7 @@ dola.com @!cn
 
 ### cerebras
 
-[`data/cerebras`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/cerebras)
+[`data/cerebras`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/cerebras)
 
 ```text
 cerebras.ai
@@ -248,7 +248,7 @@ cerebras.ai
 
 ### comfy
 
-[`data/comfy`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/comfy)
+[`data/comfy`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/comfy)
 
 ```text
 include:comfy-ui-launcher
@@ -264,7 +264,7 @@ comfyregistry.org
 
 ### comfy-ui-launcher
 
-[`data/comfy-ui-launcher`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/comfy-ui-launcher)
+[`data/comfy-ui-launcher`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/comfy-ui-launcher)
 
 ```text
 # 绘世启动器
@@ -273,7 +273,7 @@ oystermercury.top
 
 ### cursor
 
-[`data/cursor`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/cursor)
+[`data/cursor`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/cursor)
 
 ```text
 cursor-cdn.com
@@ -285,7 +285,7 @@ cursorvm.com
 
 ### elevenlabs
 
-[`data/elevenlabs`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/elevenlabs)
+[`data/elevenlabs`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/elevenlabs)
 
 ```text
 elevenlabs.com
@@ -295,7 +295,7 @@ elevenlabsusercontent.com
 
 ### envato
 
-[`data/envato`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/envato)
+[`data/envato`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/envato)
 
 ```text
 envato-static.com
@@ -306,7 +306,7 @@ themeforest.net
 
 ### github-copilot
 
-[`data/github-copilot`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/github-copilot)
+[`data/github-copilot`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/github-copilot)
 
 ```text
 githubcopilot.com
@@ -325,7 +325,7 @@ full:copilot-telemetry.githubusercontent.com @telemetry
 
 ### google-deepmind
 
-[`data/google-deepmind`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/google-deepmind)
+[`data/google-deepmind`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/google-deepmind)
 
 ```text
 # Google DeepMind
@@ -409,7 +409,7 @@ gemma.ai
 
 ### groq
 
-[`data/groq`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/groq)
+[`data/groq`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/groq)
 
 ```text
 groq.com
@@ -417,7 +417,7 @@ groq.com
 
 ### huggingface
 
-[`data/huggingface`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/huggingface)
+[`data/huggingface`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/huggingface)
 
 ```text
 hf.co
@@ -427,7 +427,7 @@ huggingface.co
 
 ### jetbrains-ai
 
-[`data/jetbrains-ai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/jetbrains-ai)
+[`data/jetbrains-ai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/jetbrains-ai)
 
 ```text
 grazie.ai
@@ -437,7 +437,7 @@ jetbrains.ai
 
 ### liveperson
 
-[`data/liveperson`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/liveperson)
+[`data/liveperson`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/liveperson)
 
 ```text
 liveperson.net
@@ -446,7 +446,7 @@ lpsnmedia.net
 
 ### manus
 
-[`data/manus`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/manus)
+[`data/manus`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/manus)
 
 ```text
 manus.im
@@ -455,7 +455,7 @@ manuscdn.com
 
 ### meta-ai
 
-[`data/meta-ai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/meta-ai)
+[`data/meta-ai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/meta-ai)
 
 ```text
 ai.meta.com
@@ -470,7 +470,7 @@ vibes.ai
 
 ### openai
 
-[`data/openai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/openai)
+[`data/openai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/openai)
 
 ```text
 # Main domain
@@ -483,6 +483,8 @@ oaistatsig.com
 oaiusercontent.com
 openai.com
 openai.org
+openaimerge.com
+searchgpt.com
 sora.com
 
 # CDN & API
@@ -495,8 +497,10 @@ full:openaicomproductionae4b.blob.core.windows.net
 full:production-openaicom-storage.azureedge.net
 regexp:^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 
-# tracking
+# Tracking
 full:browser-intake-datadoghq.com @ads @telemetry
+full:o207216.ingest.sentry.io @ads @telemetry
+full:o207216.ingest.us.sentry.io @ads @telemetry
 full:o33249.ingest.sentry.io @ads @telemetry
 full:o33249.ingest.us.sentry.io @ads @telemetry
 full:openai.qualtrics.com @ads
@@ -509,7 +513,7 @@ turn.livekit.cloud
 
 ### perplexity
 
-[`data/perplexity`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/perplexity)
+[`data/perplexity`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/perplexity)
 
 ```text
 perplexity.ai
@@ -522,7 +526,7 @@ full:pplx-res.cloudinary.com
 
 ### poe
 
-[`data/poe`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/poe)
+[`data/poe`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/poe)
 
 ```text
 poe.com
@@ -531,7 +535,7 @@ poecdn.net
 
 ### windsurf
 
-[`data/windsurf`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/windsurf)
+[`data/windsurf`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/windsurf)
 
 ```text
 codeium.com
@@ -542,7 +546,7 @@ windsurf.com
 
 ### xai
 
-[`data/xai`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/xai)
+[`data/xai`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/xai)
 
 ```text
 grok.com
@@ -554,7 +558,7 @@ x.ai
 
 ### youmind
 
-[`data/youmind`](https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/youmind)
+[`data/youmind`](https://github.com/v2fly/domain-list-community/blob/3b638b55da25c985a89e9e00fe124030dea87eab/data/youmind)
 
 ```text
 # Youmind
