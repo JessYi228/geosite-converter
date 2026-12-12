@@ -3,15 +3,15 @@
   "projectRevision": "cd92e138d7863bab8a700a5658028d4ef237721c",
   "upstream": {
     "repository": "https://github.com/v2fly/domain-list-community.git",
-    "revision": "af726614e140010acaafbc8f2c26899ba048de1e"
+    "revision": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c"
   },
   "ai": {
     "name": "ai",
     "selectors": [
       "category-ai-!cn"
     ],
-    "surge": 229,
-    "mihomo": 230,
+    "surge": 237,
+    "mihomo": 238,
     "surgeUnsupportedRegexp": [
       "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
     ],
@@ -44,9 +44,9 @@
   },
   "sourceLists": 1561,
   "sha256": {
-    "surge/ai.list": "bd9a7ce1b3fde2e697b422d9595a1205e7f9f6de1fdd68b57f63aedd4651f518",
-    "mihomo/ai.yaml": "f008c4e28db867b90aa75a8e7bec50342157a0ea2c35c34849a25b7be357cc8c",
-    "source.json": "79f742e4f5688724b08e4a134aac70d64295cec461dbed13dd82d5c38c8b4261",
-    "AI-SOURCES.md": "debac1081406cc561630bc095825a41ab14287886d8261e2524a8e31e7a3aa65"
+    "surge/ai.list": "95a1dbe305c028ba60797e91dc1e04463cff5db6b026a460a120d17240de5261",
+    "mihomo/ai.yaml": "32f7ef8329a65977a4f7348de49c4f171753a54a0bb63c0c5ad812ec3f6d190d",
+    "source.json": "04ea5769d3ebbfb4d854fb6b594b0991b939605fabfdfad1315e2a6b96afccd1",
+    "AI-SOURCES.md": "abc31f2c3444c859e1ff489f48642681d5b1194e71822ffef97d51d55d51f6e7"
   }
 }
