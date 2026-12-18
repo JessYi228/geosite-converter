@@ -3,7 +3,7 @@
   "projectRevision": "cd92e138d7863bab8a700a5658028d4ef237721c",
   "upstream": {
     "repository": "https://github.com/v2fly/domain-list-community.git",
-    "revision": "345470dac5b0f053cfa7733a93a8fc5858baed67"
+    "revision": "a66d7331c93a0268eb9517b57ca288d1e05f9722"
   },
   "ai": {
     "name": "ai",
@@ -46,7 +46,7 @@
   "sha256": {
     "surge/ai.list": "7bb6250a32184bb7605300a8a56a8c33c9da65bae8a82a5be94a0d2324779bf3",
     "mihomo/ai.yaml": "df54d3f2e0e7bb4adc07ee300eb8f600e62f33e9c284dabaab209d0d0030b90b",
-    "source.json": "ef7b20c397e316c1c2e5146749f574fa0d6be5599671023bece4928959029603",
-    "AI-SOURCES.md": "e7f33b58c6f31fba8a979dcfae54670087731f994f2da86bb33057abe6fe69e3"
+    "source.json": "7e8f6abb261a9e3b7cedad62c530750093d82647cd4b947d916d884376be774c",
+    "AI-SOURCES.md": "7f999818b32b9e43ba36516a198fc7dcef2bbec4546cd4cb79b76976248bc256"
   }
 }
